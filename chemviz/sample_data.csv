@@ -1,0 +1,21 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Pump-A1,Pump,150.5,45.2,85.0
+Reactor-B2,Reactor,200.3,120.5,350.0
+Valve-C3,Valve,75.8,30.1,65.5
+Heat-Ex-D4,HeatEx,180.2,55.0,200.0
+Compressor-E5,Compressor,300.0,200.0,150.0
+Pump-A2,Pump,145.0,42.5,80.0
+Reactor-B3,Reactor,195.5,115.0,340.0
+Valve-C4,Valve,70.2,28.5,60.0
+Heat-Ex-D5,HeatEx,175.8,52.3,195.0
+Compressor-E6,Compressor,295.0,195.5,145.0
+Pump-A3,Pump,155.2,48.0,88.0
+Valve-C5,Valve,78.5,31.2,67.0
+Tank-F1,Tank,0.0,5.0,25.0
+Tank-F2,Tank,0.0,5.5,26.0
+Mixer-G1,Mixer,120.5,35.0,75.0
+Mixer-G2,Mixer,118.0,33.5,72.0
+Separator-H1,Separator,165.0,60.0,110.0
+Separator-H2,Separator,160.5,58.5,108.0
+Filter-I1,Filter,85.0,25.0,55.0
+Filter-I2,Filter,82.5,24.0,53.0
